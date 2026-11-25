@@ -1,0 +1,33 @@
+'use strict';
+
+const { defineConfig, globalIgnores } = require( 'eslint/config' );
+const wikimedia = require( 'eslint-config-wikimedia/flat' );
+
+// Directories with their own config, which other configs don't apply to.
+// These were directories with `"root": true` in .eslintrc.json.
+const rootDirs = {
+	modules: [ 'modules/**' ]
+};
+
+module.exports = defineConfig( [
+	globalIgnores( [
+		'vendor/'
+	] ),
+
+	// Gruntfile.js, etc.
+	{
+		ignores: Object.values( rootDirs ).flat(),
+		extends: [ wikimedia( 'server' ) ]
+	},
+
+	// Code which runs in MediaWiki
+	{
+		files: rootDirs.modules,
+		extends: [ wikimedia( 'client', 'jquery', 'mediawiki' ) ],
+		languageOptions: {
+			globals: {
+				ve: 'readonly'
+			}
+		}
+	}
+] );
