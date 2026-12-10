@@ -2,9 +2,19 @@
 	"@metadata": {
 		"authors": [
 			"Candalua",
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
+	"disambig-desc": "Xonta el tag <code><nowiki>__DISAMBIG__</nowiki></code> par marcar łe [[Special:DisambiguationPages|pàjine de dixanbiguasion]]",
 	"disambiguationpages": "Pàjine de disanbiguasion",
-	"disambiguationpagelinks": "Pàjine che łe ponta a pàjine de dixanbiguasion"
+	"disambiguationpages-summary": "Sta lista ła contien tute łe pàjine de dixanbiguasion so {{SITENAME}}.<br />\nNa pàjina ła vien considerada na pàjina de dixanbiguasion se ła contien el tag <code><nowiki>__DISAMBIG__</nowiki></code> (o un alias ecuivałente).",
+	"disambiguationpagelinks": "Pàjine che łe ponta a pàjine de dixanbiguasion",
+	"disambiguationpagelinks-summary": "Łe pàjine de soto łe contien almanco un łigamento a na pàjina de dixanbiguasion.\nPodarìa èser nesesario cołegarłe a na pàjina pì apropriada.<br />\nNa pàjina ła vien considerada na pàjina de dixanbiguasion se ła contien el tag <code><nowiki>__DISAMBIG__</nowiki></code> (o un alias ecuivałente).",
+	"visualeditor-dialog-meta-settings-disambiguation-label": "Sta ła xe na pàjina de dixanbiguasion",
+	"tag-disambiguator-link-added": "Łigamenti de dixanbiguasion",
+	"tag-disambiguator-link-added-description": "Canbiamenti che i xonta łigamenti a pàjine de dixanbiguasion",
+	"disambiguator-notification-question": "Vuto rèndar pì specìfego sto łigamento?",
+	"disambiguator-notification-summary": "Te ghè xontà un łigamento a \"[[$1]]\", che <strong>no</strong> ła xe na pàjina de contegnuo, ma na lista de [https://mediawiki.org/wiki/Special:MyLanguage/Help:Extension:Disambiguator argomenti co nomi simiłi].",
+	"disambiguator-review-link": "Revixa el łigamento"
 }
