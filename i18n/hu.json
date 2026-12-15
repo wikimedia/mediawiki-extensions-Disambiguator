@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Dj",
 			"Tacsipacsi"
 		]
 	},
@@ -11,5 +12,8 @@
 	"disambiguationpagelinks-summary": "Az alábbi lapok legalább egy egyértelműsítő lapra tartalmaznak hivatkozásokat.\nLehet, hogy inkább egy pontosabb linkre lenne szükségük.<br />\nEgy lap akkor számít egyértelműsítőnek, ha tartalmazza a <code><nowiki>__DISAMBIG__</nowiki></code> varázsszót (vagy egy megfelelőjét).",
 	"visualeditor-dialog-meta-settings-disambiguation-label": "Ez egy egyértelműsítő lap",
 	"tag-disambiguator-link-added": "Egyértelműsítő hivatkozások",
-	"tag-disambiguator-link-added-description": "Egyértelműsítő lapra mutató hivatkozást hozzáadó szerkesztések"
+	"tag-disambiguator-link-added-description": "Egyértelműsítő lapra mutató hivatkozást hozzáadó szerkesztések",
+	"disambiguator-notification-question": "Szeretnéd pontosítani ezt a hivatkozást?",
+	"disambiguator-notification-summary": "A(z) „[[$1]]” lapra hivatkoztál, amely <strong>nem</strong> tartalmi lap, hanem a [https://mediawiki.org/wiki/Special:MyLanguage/Help:Extension:Disambiguator hasonló nevű témák] listáját tartalmazó egyértelműsítő lap.",
+	"disambiguator-review-link": "Ellenőrizd a hivatkozást"
 }
