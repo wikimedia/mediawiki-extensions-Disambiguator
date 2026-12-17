@@ -2,13 +2,19 @@
 	"@metadata": {
 		"authors": [
 			"Anakmalaysia",
-			"Aurora"
+			"Aurora",
+			"Hakimi97"
 		]
 	},
-	"disambig-desc": "Membubuh teg <code><nowiki>__DISAMBIG__</nowiki></code> untuk menandakan [[Special:DisambiguationPages|halaman nyahkekaburan]]",
+	"disambig-desc": "Membubuh teg <code><nowiki>__DISAMBIG__</nowiki></code> untuk menandakan [[Special:DisambiguationPages|laman nyahkekaburan]]",
 	"disambiguationpages": "Laman nyahkekaburan",
-	"disambiguationpages-summary": "Yang berikut merupakan senarai semua halaman nyahkekaburan di {{SITENAME}}.<br />Sesebuah halaman yang mengandungi teg <code><nowiki>__DISAMBIG__</nowiki></code> (atau alias yang seumpamanya) dianggap sebagai halaman nyahkekaburan.",
+	"disambiguationpages-summary": "Yang berikut merupakan senarai semua laman nyahkekaburan di {{SITENAME}}.<br />\nSesebuah laman yang mengandungi teg <code><nowiki>__DISAMBIG__</nowiki></code> (atau alias yang seumpamanya) dianggap sebagai laman nyahkekaburan.",
 	"disambiguationpagelinks": "Laman yang berpaut dengan laman nyahkekaburan",
-	"disambiguationpagelinks-summary": "Halaman-halaman yang berikut mengandungi sekurang-kurangnya satu pautan ke halaman nyahkekaburan, tetapi seharusnya berpautan dengan halaman yang lebih sesuai.<br />Sesebuah halaman yang mengandungi teg <code><nowiki>__DISAMBIG__</nowiki></code> (atau alias yang seumpamanya) dianggap sebagai halaman nyahkekaburan.",
-	"visualeditor-dialog-meta-settings-disambiguation-label": "Ini ialah laman nyahkekaburan"
+	"disambiguationpagelinks-summary": "Laman-laman berikut mengandungi sekurang-kurangnya satu pautan ke laman nyahkekaburan, tetapi seharusnya berpautan dengan laman yang lebih sesuai.<br />\nSesebuah laman yang mengandungi teg <code><nowiki>__DISAMBIG__</nowiki></code> (atau alias yang seumpamanya) dianggap sebagai laman nyahkekaburan.",
+	"visualeditor-dialog-meta-settings-disambiguation-label": "Ini ialah laman nyahkekaburan",
+	"tag-disambiguator-link-added": "Pautan nyahkekaburan",
+	"tag-disambiguator-link-added-description": "Suntingan yang menambah pautan ke laman nyahkekaburan",
+	"disambiguator-notification-question": "Adakah anda ingin menjadikan pautan ini lebih khusus?",
+	"disambiguator-notification-summary": "Anda memautkan ke \"[[$1]]\" yang <strong>bukan</strong> merupakan laman kandungan tetapi senarai [https://mediawiki.org/wiki/Special:MyLanguage/Help:Extension:Disambiguator topik dengan nama yang seakan].",
+	"disambiguator-review-link": "Semak balik pautan"
 }
