@@ -4,5 +4,15 @@
 			"Tauqeerkhansurani"
 		]
 	},
-	"tag-disambiguator-link-added-description": "اوہ تبدیلیاں جیہڑیاں ابہام دور کرݨ آلے ورقیاں ݙو ڳانڈھے شامل کریندیاں ہن"
+	"disambig-desc": "ٹیگ <code><nowiki>__DISAMBIG__</nowiki></code> شامل کریندے تاں جو [[Special:DisambiguationPages|ابہام ختم کرݨ آلے صفحے]] نشان زد تھیون",
+	"disambiguationpages": "ابہام ختم کرݨ آلے صفحے",
+	"disambiguationpages-summary": "ہیٹھ {{SITENAME}} دے سارے ابہام ختم کرݨ آلے صفحیاں دی فہرست ہے۔<br />ہک صفحہ ابہام ختم کرݨ آلا صفحہ سمجھیا ویندے جے اوندے وچ ٹیگ <code><nowiki>__DISAMBIG__</nowiki></code> ہووے (یا مساوی متبادل ناں)۔",
+	"disambiguationpagelinks": "ابہام ختم کرݨ آلے صفحیاں نال جڑے صفحے",
+	"disambiguationpagelinks-summary": "ہیٹھ آلے صفحیاں وچ ابہام ختم کرݨ آلے صفحے نال گھٹ توں گھٹ ہک جوڑ ہے۔ اِنہاں کوں اوندے بجائے ودھ مناسب صفحے نال جوڑݨا پے سڳدے۔<br />ہک صفحہ ابہام ختم کرݨ آلا صفحہ سمجھیا ویندے جے اوندے وچ ٹیگ <code><nowiki>__DISAMBIG__</nowiki></code> ہووے (یا مساوی متبادل ناں)۔",
+	"visualeditor-dialog-meta-settings-disambiguation-label": "اِیہ ابہام ختم کرݨ آلا صفحہ ہے",
+	"tag-disambiguator-link-added": "ابہام ختم کرݨ آلے جوڑ",
+	"tag-disambiguator-link-added-description": "اوہ تبدیلیاں جیہڑیاں ابہام دور کرݨ آلے ورقیاں ݙو ڳانڈھے شامل کریندیاں ہن",
+	"disambiguator-notification-question": "کیا تساں اِیہ جوڑ ودھ مخصوص بݨاوݨا چاہندے ہیوے؟",
+	"disambiguator-notification-summary": "تساں \"[[$1]]\" نال جوڑیا جیہڑا مواد صفحہ <strong>کائنی</strong> بلکہ [https://mediawiki.org/wiki/Special:MyLanguage/Help:Extension:Disambiguator ایہو جیہے نانواں آلے موضوعات دی فہرست] ہے۔",
+	"disambiguator-review-link": "جانچ جوڑ"
 }
