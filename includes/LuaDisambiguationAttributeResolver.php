@@ -3,7 +3,7 @@
 namespace MediaWiki\Extension\Disambiguator;
 
 use MediaWiki\Extension\Scribunto\Engines\LuaCommon\TitleAttributeResolver;
-use MediaWiki\Linker\LinkTarget;
+use MediaWiki\Title\LinkTarget;
 use MediaWiki\Title\Title;
 
 class LuaDisambiguationAttributeResolver extends TitleAttributeResolver {
